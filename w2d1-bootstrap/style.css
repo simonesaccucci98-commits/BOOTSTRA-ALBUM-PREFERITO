@@ -1,0 +1,105 @@
+
+/* STILE GENERALE */
+
+body {
+    background-color: #121212;
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background-color: #1c1c1c !important;
+    padding: 18px 0;
+    border-bottom: 1px solid #333333;
+}
+
+.navbar-brand {
+    color: #1ed760 !important;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #b3b3b3;
+}
+
+.nav-link:hover {
+    color: #1ed760;
+}
+
+.navbar-nav .nav-link.active {
+    color: #1ed760;
+}
+
+/* TITOLI DELLE SEZIONI */
+
+section h2 {
+    border-left: 4px solid #1ed760;
+    padding-left: 15px;
+}
+
+/* CARD DEGLI ALBUM */
+
+.album-card {
+    background-color: #242424 !important;
+}
+
+.album-card:hover {
+    background-color: #303030 !important;
+}
+
+.album-card img {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.album-card .card-body {
+    padding: 12px 6px;
+}
+
+.album-card .card-title {
+    font-size: 16px;
+}
+
+.album-card .card-text {
+    font-size: 14px;
+}
+
+/* ETICHETTE DEI GENERI MUSICALI */
+
+.badge {
+    background-color: #1ed760 !important;
+    color: #121212;
+    font-weight: normal;
+}
+
+/* ALBUM PREFERITO */
+
+#top-album {
+    background-color: #1c1c1c;
+    border-top: 1px solid #333333;
+}
+
+.copertina img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+#top-album .text-muted {
+    color: #b3b3b3 !important;
+}
+
+/* TRACKLIST */
+
+.list-group-item {
+    background-color: #242424 !important;
+    border-color: #383838 !important;
+    padding: 15px;
+}
+
+.list-group-item:hover {
+    background-color: #303030 !important;
+}
